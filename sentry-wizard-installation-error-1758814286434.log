@@ -1,0 +1,94 @@
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: @sanity/next-loader@0.0.1-canary.30
+npm warn Found: @sanity/client@7.11.2
+npm warn node_modules/@sanity/client
+npm warn   @sanity/client@"^7.11.1" from @sanity/cli@4.8.1
+npm warn   node_modules/@sanity/cli
+npm warn     @sanity/cli@"4.8.1" from sanity@4.8.1
+npm warn     node_modules/sanity
+npm warn   14 more (@sanity/export, @sanity/types, @sanity/migrate, ...)
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer @sanity/client@"^6.22.0" from @sanity/next-loader@0.0.1-canary.30
+npm warn node_modules/@sanity/next-loader
+npm warn   @sanity/next-loader@"0.0.1-canary.30" from next-sanity@9.5.1-canary.23
+npm warn   node_modules/next-sanity
+npm warn
+npm warn Conflicting peer dependency: @sanity/client@6.29.1
+npm warn node_modules/@sanity/client
+npm warn   peer @sanity/client@"^6.22.0" from @sanity/next-loader@0.0.1-canary.30
+npm warn   node_modules/@sanity/next-loader
+npm warn     @sanity/next-loader@"0.0.1-canary.30" from next-sanity@9.5.1-canary.23
+npm warn     node_modules/next-sanity
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: @sanity/visual-editing@2.1.11-canary.33
+npm warn Found: @sanity/client@6.29.1
+npm warn node_modules/@sanity/visual-editing/node_modules/@sanity/client
+npm warn   @sanity/client@"^6.21.3" from @sanity/mutate@0.10.1-canary.4
+npm warn   node_modules/@sanity/visual-editing/node_modules/@sanity/mutate
+npm warn     @sanity/mutate@"0.10.1-canary.4" from @sanity/visual-editing@2.1.11-canary.33
+npm warn     node_modules/@sanity/visual-editing
+npm warn   1 more (@sanity/preview-url-secret)
+npm warn
+npm warn Could not resolve dependency:
+npm warn peerOptional @sanity/client@"^6.22.0" from @sanity/visual-editing@2.1.11-canary.33
+npm warn node_modules/@sanity/visual-editing
+npm warn   @sanity/visual-editing@"2.1.11-canary.33" from next-sanity@9.5.1-canary.23
+npm warn   node_modules/next-sanity
+npm warn
+npm warn Conflicting peer dependency: @sanity/client@6.29.1
+npm warn node_modules/@sanity/client
+npm warn   peerOptional @sanity/client@"^6.22.0" from @sanity/visual-editing@2.1.11-canary.33
+npm warn   node_modules/@sanity/visual-editing
+npm warn     @sanity/visual-editing@"2.1.11-canary.33" from next-sanity@9.5.1-canary.23
+npm warn     node_modules/next-sanity
+npm error code ERESOLVE
+npm error ERESOLVE could not resolve
+npm error
+npm error While resolving: next-sanity@9.5.1-canary.23
+npm error Found: @sanity/types@4.8.1
+npm error node_modules/@sanity/types
+npm error   peer @sanity/types@"^4.8.1" from @portabletext/block-tools@3.5.5
+npm error   node_modules/@portabletext/block-tools
+npm error     @portabletext/block-tools@"^3.5.5" from @portabletext/editor@2.9.2
+npm error     node_modules/@portabletext/editor
+npm error       @portabletext/editor@"^2.8.3" from sanity@4.8.1
+npm error       node_modules/sanity
+npm error         peerOptional sanity@"*" from @sanity/preview-url-secret@2.1.15
+npm error         node_modules/@sanity/preview-url-secret
+npm error         2 more (sanity-plugin-markdown, the root project)
+npm error     @portabletext/block-tools@"^3.5.4" from sanity@4.8.1
+npm error     node_modules/sanity
+npm error       peerOptional sanity@"*" from @sanity/preview-url-secret@2.1.15
+npm error       node_modules/@sanity/preview-url-secret
+npm error         @sanity/preview-url-secret@"^2.1.15" from sanity@4.8.1
+npm error       2 more (sanity-plugin-markdown, the root project)
+npm error   peer @sanity/types@"^4.8.1" from @portabletext/editor@2.9.2
+npm error   node_modules/@portabletext/editor
+npm error     @portabletext/editor@"^2.8.3" from sanity@4.8.1
+npm error     node_modules/sanity
+npm error       peerOptional sanity@"*" from @sanity/preview-url-secret@2.1.15
+npm error       node_modules/@sanity/preview-url-secret
+npm error         @sanity/preview-url-secret@"^2.1.15" from sanity@4.8.1
+npm error       2 more (sanity-plugin-markdown, the root project)
+npm error   8 more (@portabletext/sanity-bridge, @sanity/insert-menu, ...)
+npm error
+npm error Could not resolve dependency:
+npm error peer @sanity/types@"^3.57.4" from next-sanity@9.5.1-canary.23
+npm error node_modules/next-sanity
+npm error   next-sanity@"^9.5.1-canary.23" from the root project
+npm error
+npm error Conflicting peer dependency: @sanity/types@3.99.0
+npm error node_modules/@sanity/types
+npm error   peer @sanity/types@"^3.57.4" from next-sanity@9.5.1-canary.23
+npm error   node_modules/next-sanity
+npm error     next-sanity@"^9.5.1-canary.23" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error C:\Users\info\AppData\Local\npm-cache\_logs\2025-09-25T15_31_23_154Z-eresolve-report.txt
+npm error A complete log of this run can be found in: C:\Users\info\AppData\Local\npm-cache\_logs\2025-09-25T15_31_23_154Z-debug-0.log
